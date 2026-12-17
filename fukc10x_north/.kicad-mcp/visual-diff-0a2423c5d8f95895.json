@@ -1,0 +1,27 @@
+{
+  "status": "ready",
+  "schematic_path": "C:\\Users\\phili\\Documents\\Fullsize-Universal-Keyboard-Circuitry-10X\\fukc10x_north\\fukc10x_north.kicad_sch",
+  "before_snapshot": "C:\\Users\\phili\\Documents\\Fullsize-Universal-Keyboard-Circuitry-10X\\fukc10x_north\\.kicad-mcp\\visual-diff-0a2423c5d8f95895-before.kicad_sch",
+  "before_sha256": "4e197381399f5bfcadae84d422004c63132aa77001edb9ad6389692b0e1faa01",
+  "after_sha256": "a5417db2d0593adf33704dc1a0fa5fd53385dd53fb5761b51f59fbed167f1879",
+  "changed_objects": [
+    {
+      "id": "label:global_label:SWCLK",
+      "kind": "label",
+      "change": "added",
+      "before": null,
+      "after": {
+        "kind": "label",
+        "label_type": "global_label",
+        "name": "SWCLK",
+        "x": 363.22,
+        "y": 48.26,
+        "rotation": 90
+      }
+    }
+  ],
+  "changed_refs": [],
+  "changed_nets": [
+    "SWCLK"
+  ]
+}
